@@ -22,6 +22,9 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
+      - name: Ensure .env.example exists
+        run: touch .env.example
+
       - name: Build Debug APK
         run: ./gradlew assembleDebug
 
@@ -30,3 +33,4 @@ jobs:
         with:
           name: TuneNote-debug-apk
           path: app/build/outputs/apk/debug/*.apk
+          
