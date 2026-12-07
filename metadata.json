@@ -1,0 +1,8 @@
+{
+  "name": "Remix TuneNote",
+  "description": "Vocal pitch trainer \u0026 microphone tuner (UA/EN) with 12 notes, 4 octaves per note, and 415–450 Hz tuning in a hand-drawn notebook style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
