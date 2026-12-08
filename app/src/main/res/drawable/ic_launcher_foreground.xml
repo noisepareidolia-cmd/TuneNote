@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/ic_tunenote_sketch_1796645774992"
+        android:drawable="@drawable/ic_tunenote_headphones_1796710593192"
         android:gravity="center" />
 </layer-list>
